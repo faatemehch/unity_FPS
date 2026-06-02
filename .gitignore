@@ -1,0 +1,19 @@
+# OS generated files
+.DS_Store
+
+# IDE settings (if not shared)
+.vscode/
+.idea/
+
+# Unity generated project files
+*.csproj
+*.sln
+
+# Unity cache & temp folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
