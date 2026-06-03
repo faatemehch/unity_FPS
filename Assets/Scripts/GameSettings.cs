@@ -8,7 +8,7 @@ public class GameSettings : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-
+        // Cursor.lockState = CursorLockMode.Locked;
     }
 
     // Update is called once per frame
@@ -25,6 +25,11 @@ public class GameSettings : MonoBehaviour
                 Time.timeScale = 0;
             }
             isPaused = !isPaused;
+        }
+        if (Input.GetKey(KeyCode.Q))
+        {
+            UnityEditor.EditorApplication.isPaused = false;
+            // Application.Quit();
         }
     }
 }
