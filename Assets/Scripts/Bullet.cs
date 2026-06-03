@@ -10,8 +10,12 @@ public class Bullet : MonoBehaviour
         if (collision.gameObject.CompareTag("Target"))
         {
             print("Hit " + collision.gameObject.name + "!");
-            // Destroy(gameObject);
+            Destroy(gameObject);
             // Destroy(collision.gameObject, .5f);
+        }
+        else if(collision.gameObject.CompareTag("Wall"))
+        {
+            print("Hit " + collision.gameObject.name + "!");
         }
     }
 }
