@@ -188,7 +188,7 @@ TrailRenderer:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
-        time: 0.0671463
+        time: 0.062351227
         value: 0.07142639
         inSlope: 0
         outSlope: 0
