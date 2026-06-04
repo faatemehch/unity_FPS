@@ -26,7 +26,7 @@ public class GameSettings : MonoBehaviour
         }
         if (Input.GetKey(KeyCode.Q))
         {
-            UnityEditor.EditorApplication.isPaused = false;
+            UnityEditor.EditorApplication.isPlaying = false;
             // Application.Quit();
         }
     }

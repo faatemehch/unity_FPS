@@ -19,6 +19,11 @@ public class Bullet : MonoBehaviour
             // print("Hit " + collision.gameObject.name + "!");
             CreateBulletImpactEffect(collision);
         }
+         if (collision.gameObject.CompareTag("Beer"))
+        {
+            Debug.Log("Hit a beer bottle");
+            collision.gameObject.GetComponent<BeerBottle>().Shatter();
+        }
     }
     void CreateBulletImpactEffect(Collision collision)
     {
